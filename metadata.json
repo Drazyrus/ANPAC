@@ -1,0 +1,7 @@
+{
+  "name": "ANPAC Industrial ERP V2",
+  "description": "Enterprise ERP for high-availability industries. Features PC/Mobile adaptive UI, Branding Control, Financial Auditing and Stock Management.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
